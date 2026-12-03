@@ -14,6 +14,9 @@ There is also an GPIO expansion, so you can add more sensors for smart home, for
 ##  Firmware
 Just assemble what you want in ESPhome in HomeAssistant
 
+## Story
+I have seen some amount of videos where people praise such a typo smart screens for smart home. I also heve smart home, so i thought of making something like this. I wanted something samll, for the shelf in my room. Also, i wanted it to have temp and humidity measurments. So i had to choose the parts... I found small display, to it to not die in few hours, i have chosen my beloved esp 32 c6 n8 with thread/zigbee support, and i added pins for the expansion. The hardest part of it all was chosing the right display, because e-ink displays are expensive😅. Because i have already made a few PCB's, i havent ran i any big technical issue, except of wondering how to cnnect the display.   
+
 ##  BOM
 | Part | Qty | Unit | Total |
 | :--- | :---: | :---: | :---: |
